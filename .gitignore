@@ -1,0 +1,10 @@
+# Solo se versionan los scripts del taller y el README
+/*
+!/.gitignore
+!/README.md
+!/Assets/
+/Assets/*
+!/Assets/TallerAR/
+!/Assets/TallerAR.meta
+/Assets/TallerAR/Materiales/
+/Assets/TallerAR/Materiales.meta
